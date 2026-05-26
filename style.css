@@ -1,0 +1,272 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.esquerda {
+    top: 0;
+    position: sticky;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(245, 245, 245);
+    width: 20%;
+    height: 100vh;
+    text-align: center;
+}
+
+.cima {
+    margin-left: 5%;
+    align-items: center;
+    font-family: "Montserrat", sans-serif;
+}
+
+a img {
+    border-radius: 55%;
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    margin-top: 10%;
+}
+
+.pags {
+    list-style: none;
+    text-align: center;
+    padding: 50px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    color: rgb(105, 104, 104);
+}
+
+.caixa {
+    padding-top: 250px;
+    text-align: center;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    color: rgb(51, 51, 51);
+}
+
+.direita1 {
+    display: flex;
+    background-color: rgb(245, 245, 245);
+    width: 80%;
+    height: 963px;
+}
+
+.imgcentro {
+    height: 963px;
+    width: auto;
+    display: flex;
+}
+
+.imgcentro img {
+    height: 963px;
+    object-fit: cover;
+    width: 745px;
+}
+
+.textos {
+    height: 90%;
+    width: 80%;
+}
+
+.textos h1 {
+    position: absolute;
+    color: #e6e6e6;
+    font-family: "Poppins", Arial, sans-serif;
+    font-size: 70px;
+    font-weight: 700;
+    padding-top: 22vh;
+    z-index: 0;
+}
+
+.textos span {
+    position: absolute;
+    font-family: "Poppins", Arial, sans-serif;
+    z-index: 99;
+    font-size: 24px;
+    color: #bfbfbf;
+    font-weight: 400;
+    padding-top: 26vh;
+    left: 63%;
+    padding-bottom: 0;
+}
+
+
+
+.textos h2 {
+    font-weight: 2500;
+    font-size: 37px;
+    font-family: "Poppins", Arial, sans-serif;
+    color: black;
+    height: 150px;
+    padding-top: 30vh;
+    padding-left: 5vh;
+    line-height: 1.5;
+}
+
+.textos p {
+    display: flex;
+    -ms-flex-align: end;
+    padding-top: 15vh;
+    padding-left: 5vh;
+    color: rgb(139, 136, 136);
+    font-family: "Montserrat", Arial, sans-serif;
+    font-weight: 500;
+    font-size: 17px;
+
+}
+
+.assinatura {
+    color: black;
+    font-size: 40px;
+    font-family: "Herr Von Muellerhoff", cursive;
+    font-weight: 100;
+    padding-left: 5vh;
+    padding-top: 2vh;
+    padding-bottom: 2vh;
+}
+
+.logo {
+    display: flex;
+    flex-direction: row;
+    width: 15vw;
+    height: 3vh;
+
+}
+
+
+.logo img {
+    margin-left: 45px;
+}
+
+.fotos {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 78%;
+    margin-left: 20%;
+    height: 40vh;
+    background-color: white;
+    align-items: center;
+}
+
+.follow {
+    color: rgb(29, 29, 29);
+    display: flex;
+    font-size: 15px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-family: "Poppins", Arial, sans-serif;
+    line-height: 100px;
+    height: 10vh;
+}
+
+
+.fileira {
+    display: flex;
+    align-items: center;
+    height: 350px;
+}
+
+.fileira img {
+    height: 200px;
+    width: 222px;
+    background-size: cover;
+    object-fit: cover;
+}
+
+.rodape {
+    display: flex;
+    background-color: #242423;
+    width: 80%;
+    margin-left: 20%;
+    height: 57vh;
+    padding: 10vh;
+    padding-left: 30vh;
+    padding-right: 20vh;
+}
+
+.pt1 {
+    height: 30vh;
+    width: 28vh;
+    align-items: center;
+}
+
+.pt1 h3 {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    display: flex;
+    font-size: 15px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-family: "Poppins", Arial, sans-serif;
+    padding-bottom: 4vh;
+}
+
+.pt1 ul {
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    width: 300px;
+}
+
+.pt1 li {
+    width: 90px;
+    height: 90px;
+    overflow: hidden;
+}
+
+.pt1 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.pt2 {
+    height: 30vh;
+    width: 30vh;
+    align-items: center;
+}
+
+.pt2 h3 {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    display: flex;
+    font-size: 15px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-family: "Poppins", Arial, sans-serif;
+    padding-bottom: 4vh;
+    padding-left: 4vh;
+}
+
+
+
+.pt2 ul li {
+    list-style: none;
+    margin-bottom: 2px;
+    padding-top: 5px;
+    padding-bottom: 2px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.pt2 ul li a {
+    text-decoration: none;
+    color: #999999;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+#numerozinho {
+
+    color: #fff;
+    font-weight: 300;
+}
